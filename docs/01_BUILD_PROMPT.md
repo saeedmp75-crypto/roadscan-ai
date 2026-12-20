@@ -113,12 +113,23 @@
 
 ---
 
-## Submission links (fill in after deployment)
+## Submission links
 
 | Item | Link |
 |---|---|
-| Submission Link (Deployment / Streamlit) | `https://<app-name>.streamlit.app` *(pending deployment)* |
-| Code Link (GitHub) | `https://github.com/<account>/roadscan-ai` *(pending push)* |
-| Presentation Slides Link | *(upload `RoadScan_AI_Slides.pptx` to Google Slides, share "Anyone with link")* |
-| PRD Document Link | *(upload `RoadScan_AI_PRD_Hackathon.docx` to Google Docs, share "Anyone with link")* |
-| Presentation Video Link | *(record with the video script, upload to YouTube unlisted / Google Drive)* |
+| Submission Link (Deployment / Streamlit) | <https://roadscan-ai-pathan.streamlit.app> |
+| Code Link (GitHub) | <https://github.com/saeedmp75-crypto/roadscan-ai> |
+| Presentation Slides Link | <https://github.com/saeedmp75-crypto/roadscan-ai/blob/main/docs/submission/RoadScan_AI_Slides.pdf> |
+| PRD Document Link | <https://github.com/saeedmp75-crypto/roadscan-ai/blob/main/docs/submission/RoadScan_AI_PRD.pdf> |
+| Build Prompt Link | <https://github.com/saeedmp75-crypto/roadscan-ai/blob/main/docs/01_BUILD_PROMPT.md> |
+| Presentation Video Link | *(to be recorded and uploaded by the team)* |
+
+## Team
+
+| Member | Role | Qualification |
+|---|---|---|
+| Saeed Mukhtar | Team Leader, RAMS Specialist | BE (Civil Engineering), MS (Transportation Engineering) |
+| Manha Fatima Saeed | Member-1 | BS Computer Science, final-year student |
+| Asad Bilal Bin Saeed | Member-2 | BE Civil Engineering, second-year student |
+| Muhammad Zubair | Member-3 | BS Software Engineering, second-year student |
+| Jawad Ali | Member-4 | BE Civil Engineering |

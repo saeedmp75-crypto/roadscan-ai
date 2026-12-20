@@ -80,5 +80,16 @@ haze, glare and shadows cause false alarms. The built-in detector is a baseline 
 (≥95 % type accuracy) need a YOLO/U-Net model trained on labelled frames from the client's roads. Engineers
 review every result before PCI. ASTM D6433-18 text is copyrighted and is not included in this repository.
 
+## Submission links
+- App: https://roadscan-ai-pathan.streamlit.app
+- Code: https://github.com/saeedmp75-crypto/roadscan-ai
+- Slides: [docs/submission/RoadScan_AI_Slides.pdf](docs/submission/RoadScan_AI_Slides.pdf)
+- PRD: [docs/submission/RoadScan_AI_PRD.pdf](docs/submission/RoadScan_AI_PRD.pdf)
+- Build prompt: [docs/01_BUILD_PROMPT.md](docs/01_BUILD_PROMPT.md)
+
 ## Team
-Saeed Mukhtar (Product Manager / Team Lead) · Muhammad Zubair · Manha Fatima Saeed · Asad Bilal Bin Saeed · Jawad Ali
+- Saeed Mukhtar, Team Leader: BE (Civil Engineering), MS (Transportation Engineering), RAMS Specialist
+- Manha Fatima Saeed, Member-1: BS Computer Science, final-year student
+- Asad Bilal Bin Saeed, Member-2: BE Civil Engineering, second-year student
+- Muhammad Zubair, Member-3: BS Software Engineering, second-year student
+- Jawad Ali, Member-4: BE Civil Engineering
