@@ -1,0 +1,749 @@
+1
+00:00:00,000 --> 00:00:00,999
+Speed: 41 km/h Eiri: 1.4 Distance: 2510 meters
+Lon: 68.218214 Lat: 26.400416
+RoadId: S_SB_C0019_INS_03_R4
+
+2
+00:00:01,000 --> 00:00:01,999
+Speed: 44 km/h Eiri: 1.3 Distance: 2522.1 meters
+Lon: 68.218104 Lat: 26.400373
+RoadId: S_SB_C0019_INS_03_R4
+
+3
+00:00:02,000 --> 00:00:02,999
+Speed: 44 km/h Eiri: 1.4 Distance: 2534.3 meters
+Lon: 68.217993 Lat: 26.400324
+RoadId: S_SB_C0019_INS_03_R4
+
+4
+00:00:03,000 --> 00:00:03,999
+Speed: 40 km/h Eiri: 1.6 Distance: 2545.4 meters
+Lon: 68.217887 Lat: 26.400276
+RoadId: S_SB_C0019_INS_03_R4
+
+5
+00:00:04,000 --> 00:00:04,999
+Speed: 36 km/h Eiri: 1.7 Distance: 2555.3 meters
+Lon: 68.217798 Lat: 26.400236
+RoadId: S_SB_C0019_INS_03_R4
+
+6
+00:00:05,000 --> 00:00:05,999
+Speed: 30 km/h Eiri: 1.6 Distance: 2563.6 meters
+Lon: 68.21773 Lat: 26.400196
+RoadId: S_SB_C0019_INS_03_R4
+
+7
+00:00:06,000 --> 00:00:06,999
+Speed: 23 km/h Eiri: 1.6 Distance: 2569.9 meters
+Lon: 68.217678 Lat: 26.400168
+RoadId: S_SB_C0019_INS_03_R4
+
+8
+00:00:07,000 --> 00:00:07,999
+Speed: 15 km/h Eiri: 1.6 Distance: 2573.9 meters
+Lon: 68.217641 Lat: 26.400153
+RoadId: S_SB_C0019_INS_03_R4
+
+9
+00:00:08,000 --> 00:00:08,999
+Speed: 7 km/h Eiri: 1.6 Distance: 2575.9 meters
+Lon: 68.217609 Lat: 26.400136
+RoadId: S_SB_C0019_INS_03_R4
+
+10
+00:00:09,000 --> 00:00:09,999
+Speed: 11 km/h Eiri: 1.6 Distance: 2578.9 meters
+Lon: 68.217586 Lat: 26.400127
+RoadId: S_SB_C0019_INS_03_R4
+
+11
+00:00:10,000 --> 00:00:10,999
+Speed: 14 km/h Eiri: 1.6 Distance: 2582.9 meters
+Lon: 68.217555 Lat: 26.40011
+RoadId: S_SB_C0019_INS_03_R4
+
+12
+00:00:11,000 --> 00:00:11,999
+Speed: 19 km/h Eiri: 1.6 Distance: 2588.2 meters
+Lon: 68.217505 Lat: 26.400087
+RoadId: S_SB_C0019_INS_03_R4
+
+13
+00:00:12,000 --> 00:00:12,999
+Speed: 23 km/h Eiri: 1.8 Distance: 2594.6 meters
+Lon: 68.217448 Lat: 26.400053
+RoadId: S_SB_C0019_INS_03_R4
+
+14
+00:00:13,000 --> 00:00:13,999
+Speed: 26 km/h Eiri: 1.7 Distance: 2601.8 meters
+Lon: 68.217385 Lat: 26.400021
+RoadId: S_SB_C0019_INS_03_R4
+
+15
+00:00:14,000 --> 00:00:14,999
+Speed: 25 km/h Eiri: 3.6 Distance: 2608.9 meters
+Lon: 68.217322 Lat: 26.399987
+RoadId: S_SB_C0019_INS_03_R4
+
+16
+00:00:15,000 --> 00:00:15,999
+Speed: 26 km/h Eiri: 5.2 Distance: 2616.2 meters
+Lon: 68.217259 Lat: 26.399956
+RoadId: S_SB_C0019_INS_03_R4
+
+17
+00:00:16,000 --> 00:00:16,999
+Speed: 27 km/h Eiri: 1.9 Distance: 2623.7 meters
+Lon: 68.217193 Lat: 26.399926
+RoadId: S_SB_C0019_INS_03_R4
+
+18
+00:00:17,000 --> 00:00:17,999
+Speed: 27 km/h Eiri: 1.6 Distance: 2631.1 meters
+Lon: 68.217126 Lat: 26.399898
+RoadId: S_SB_C0019_INS_03_R4
+
+19
+00:00:18,000 --> 00:00:18,999
+Speed: 21 km/h Eiri: 1.8 Distance: 2636.8 meters
+Lon: 68.217064 Lat: 26.399872
+RoadId: S_SB_C0019_INS_03_R4
+
+20
+00:00:19,000 --> 00:00:19,999
+Speed: 17 km/h Eiri: 1.8 Distance: 2641.5 meters
+Lon: 68.217026 Lat: 26.39986
+RoadId: S_SB_C0019_INS_03_R4
+
+21
+00:00:20,000 --> 00:00:20,999
+Speed: 8 km/h Eiri: 1.8 Distance: 2643.7 meters
+Lon: 68.216998 Lat: 26.399847
+RoadId: S_SB_C0019_INS_03_R4
+
+22
+00:00:21,000 --> 00:00:21,999
+Speed: 5 km/h Eiri: 1.8 Distance: 2645.2 meters
+Lon: 68.216985 Lat: 26.399834
+RoadId: S_SB_C0019_INS_03_R4
+
+23
+00:00:22,000 --> 00:00:22,999
+Speed: 7 km/h Eiri: 1.8 Distance: 2647.1 meters
+Lon: 68.216972 Lat: 26.399824
+RoadId: S_SB_C0019_INS_03_R4
+
+24
+00:00:23,000 --> 00:00:23,999
+Speed: 12 km/h Eiri: 1.8 Distance: 2650.4 meters
+Lon: 68.216946 Lat: 26.399812
+RoadId: S_SB_C0019_INS_03_R4
+
+25
+00:00:24,000 --> 00:00:24,999
+Speed: 16 km/h Eiri: 1.8 Distance: 2654.8 meters
+Lon: 68.216904 Lat: 26.399796
+RoadId: S_SB_C0019_INS_03_R4
+
+26
+00:00:25,000 --> 00:00:25,999
+Speed: 18 km/h Eiri: 1.8 Distance: 2659.9 meters
+Lon: 68.216856 Lat: 26.39979
+RoadId: S_SB_C0019_INS_03_R4
+
+27
+00:00:26,000 --> 00:00:26,999
+Speed: 22 km/h Eiri: 2 Distance: 2665.9 meters
+Lon: 68.216798 Lat: 26.399771
+RoadId: S_SB_C0019_INS_03_R4
+
+28
+00:00:27,000 --> 00:00:27,999
+Speed: 22 km/h Eiri: 2.4 Distance: 2672.2 meters
+Lon: 68.216743 Lat: 26.399744
+RoadId: S_SB_C0019_INS_03_R4
+
+29
+00:00:28,000 --> 00:00:28,999
+Speed: 21 km/h Eiri: 1.9 Distance: 2678 meters
+Lon: 68.216688 Lat: 26.399714
+RoadId: S_SB_C0019_INS_03_R4
+
+30
+00:00:29,000 --> 00:00:29,999
+Speed: 21 km/h Eiri: 1.5 Distance: 2683.9 meters
+Lon: 68.216619 Lat: 26.399684
+RoadId: S_SB_C0019_INS_03_R4
+
+31
+00:00:30,000 --> 00:00:30,999
+Speed: 23 km/h Eiri: 1.6 Distance: 2690.4 meters
+Lon: 68.21656 Lat: 26.399669
+RoadId: S_SB_C0019_INS_03_R4
+
+32
+00:00:31,000 --> 00:00:31,999
+Speed: 25 km/h Eiri: 1.5 Distance: 2697.5 meters
+Lon: 68.216493 Lat: 26.399645
+RoadId: S_SB_C0019_INS_03_R4
+
+33
+00:00:32,000 --> 00:00:32,999
+Speed: 28 km/h Eiri: 1.8 Distance: 2705.1 meters
+Lon: 68.216428 Lat: 26.399615
+RoadId: S_SB_C0019_INS_03_R4
+
+34
+00:00:33,000 --> 00:00:33,999
+Speed: 29 km/h Eiri: 1.6 Distance: 2713.1 meters
+Lon: 68.216361 Lat: 26.399578
+RoadId: S_SB_C0019_INS_03_R4
+
+35
+00:00:34,000 --> 00:00:34,999
+Speed: 26 km/h Eiri: 1.6 Distance: 2720.4 meters
+Lon: 68.216293 Lat: 26.399542
+RoadId: S_SB_C0019_INS_03_R4
+
+36
+00:00:35,000 --> 00:00:35,999
+Speed: 20 km/h Eiri: 1.6 Distance: 2725.9 meters
+Lon: 68.216239 Lat: 26.399518
+RoadId: S_SB_C0019_INS_03_R4
+
+37
+00:00:36,000 --> 00:00:36,999
+Speed: 15 km/h Eiri: 1.6 Distance: 2730.1 meters
+Lon: 68.216207 Lat: 26.399504
+RoadId: S_SB_C0019_INS_03_R4
+
+38
+00:00:37,000 --> 00:00:37,999
+Speed: 8 km/h Eiri: 1.6 Distance: 2732.4 meters
+Lon: 68.216186 Lat: 26.399493
+RoadId: S_SB_C0019_INS_03_R4
+
+39
+00:00:38,000 --> 00:00:38,999
+Speed: 4 km/h Eiri: -1 Distance: 2733.5 meters
+Lon: 68.216186 Lat: 26.399493
+RoadId: S_SB_C0019_INS_03_R4
+
+40
+00:00:39,000 --> 00:00:39,999
+Speed: 8 km/h Eiri: 1.6 Distance: 2735.6 meters
+Lon: 68.216152 Lat: 26.399475
+RoadId: S_SB_C0019_INS_03_R4
+
+41
+00:00:40,000 --> 00:00:40,999
+Speed: 13 km/h Eiri: 1.6 Distance: 2739.2 meters
+Lon: 68.216129 Lat: 26.399464
+RoadId: S_SB_C0019_INS_03_R4
+
+42
+00:00:41,000 --> 00:00:41,999
+Speed: 16 km/h Eiri: 1.6 Distance: 2743.5 meters
+Lon: 68.216087 Lat: 26.399445
+RoadId: S_SB_C0019_INS_03_R4
+
+43
+00:00:42,000 --> 00:00:42,999
+Speed: 16 km/h Eiri: 1.6 Distance: 2748 meters
+Lon: 68.216046 Lat: 26.399428
+RoadId: S_SB_C0019_INS_03_R4
+
+44
+00:00:43,000 --> 00:00:43,999
+Speed: 18 km/h Eiri: 1.6 Distance: 2753 meters
+Lon: 68.216004 Lat: 26.399407
+RoadId: S_SB_C0019_INS_03_R4
+
+45
+00:00:44,000 --> 00:00:44,999
+Speed: 20 km/h Eiri: 1.6 Distance: 2758.5 meters
+Lon: 68.215952 Lat: 26.399389
+RoadId: S_SB_C0019_INS_03_R4
+
+46
+00:00:45,000 --> 00:00:45,999
+Speed: 21 km/h Eiri: 2.1 Distance: 2764.4 meters
+Lon: 68.215891 Lat: 26.399368
+RoadId: S_SB_C0019_INS_03_R4
+
+47
+00:00:46,000 --> 00:00:46,999
+Speed: 24 km/h Eiri: 2.2 Distance: 2770.9 meters
+Lon: 68.215826 Lat: 26.399344
+RoadId: S_SB_C0019_INS_03_R4
+
+48
+00:00:47,000 --> 00:00:47,999
+Speed: 26 km/h Eiri: 1.8 Distance: 2778.2 meters
+Lon: 68.21576 Lat: 26.399311
+RoadId: S_SB_C0019_INS_03_R4
+
+49
+00:00:48,000 --> 00:00:48,999
+Speed: 29 km/h Eiri: 1.8 Distance: 2786.3 meters
+Lon: 68.215689 Lat: 26.399275
+RoadId: S_SB_C0019_INS_03_R4
+
+50
+00:00:49,000 --> 00:00:49,999
+Speed: 31 km/h Eiri: 2.1 Distance: 2794.9 meters
+Lon: 68.215613 Lat: 26.399235
+RoadId: S_SB_C0019_INS_03_R4
+
+51
+00:00:50,000 --> 00:00:50,999
+Speed: 31 km/h Eiri: 1.6 Distance: 2803.6 meters
+Lon: 68.215538 Lat: 26.399198
+RoadId: S_SB_C0019_INS_03_R4
+
+52
+00:00:51,000 --> 00:00:51,999
+Speed: 34 km/h Eiri: 2 Distance: 2813 meters
+Lon: 68.215454 Lat: 26.399158
+RoadId: S_SB_C0019_INS_03_R4
+
+53
+00:00:52,000 --> 00:00:52,999
+Speed: 37 km/h Eiri: 1.8 Distance: 2823.3 meters
+Lon: 68.215363 Lat: 26.399115
+RoadId: S_SB_C0019_INS_03_R4
+
+54
+00:00:53,000 --> 00:00:53,999
+Speed: 39 km/h Eiri: 2 Distance: 2834.2 meters
+Lon: 68.215264 Lat: 26.399073
+RoadId: S_SB_C0019_INS_03_R4
+
+55
+00:00:54,000 --> 00:00:54,999
+Speed: 42 km/h Eiri: 2.1 Distance: 2845.8 meters
+Lon: 68.215162 Lat: 26.399025
+RoadId: S_SB_C0019_INS_03_R4
+
+56
+00:00:55,000 --> 00:00:55,999
+Speed: 43 km/h Eiri: 2.2 Distance: 2857.8 meters
+Lon: 68.215055 Lat: 26.398977
+RoadId: S_SB_C0019_INS_03_R4
+
+57
+00:00:56,000 --> 00:00:56,999
+Speed: 43 km/h Eiri: 5.1 Distance: 2869.8 meters
+Lon: 68.214949 Lat: 26.398928
+RoadId: S_SB_C0019_INS_03_R4
+
+58
+00:00:57,000 --> 00:00:57,999
+Speed: 45 km/h Eiri: 2.1 Distance: 2882.2 meters
+Lon: 68.214839 Lat: 26.398878
+RoadId: S_SB_C0019_INS_03_R4
+
+59
+00:00:58,000 --> 00:00:58,999
+Speed: 46 km/h Eiri: 1.9 Distance: 2895.1 meters
+Lon: 68.214722 Lat: 26.398826
+RoadId: S_SB_C0019_INS_03_R4
+
+60
+00:00:59,000 --> 00:00:59,999
+Speed: 48 km/h Eiri: 1.7 Distance: 2908.4 meters
+Lon: 68.214604 Lat: 26.398774
+RoadId: S_SB_C0019_INS_03_R4
+
+61
+00:01:00,000 --> 00:01:00,999
+Speed: 49 km/h Eiri: 1.6 Distance: 2922.1 meters
+Lon: 68.21448 Lat: 26.398719
+RoadId: S_SB_C0019_INS_03_R4
+
+62
+00:01:01,000 --> 00:01:01,999
+Speed: 51 km/h Eiri: 1.5 Distance: 2936.4 meters
+Lon: 68.214351 Lat: 26.398663
+RoadId: S_SB_C0019_INS_03_R4
+
+63
+00:01:02,000 --> 00:01:02,999
+Speed: 53 km/h Eiri: 1.8 Distance: 2951.1 meters
+Lon: 68.214218 Lat: 26.398604
+RoadId: S_SB_C0019_INS_03_R4
+
+64
+00:01:03,000 --> 00:01:03,999
+Speed: 55 km/h Eiri: 2.6 Distance: 2966.3 meters
+Lon: 68.214082 Lat: 26.398543
+RoadId: S_SB_C0019_INS_03_R4
+
+65
+00:01:04,000 --> 00:01:04,999
+Speed: 56 km/h Eiri: 1.6 Distance: 2981.8 meters
+Lon: 68.213944 Lat: 26.39848
+RoadId: S_SB_C0019_INS_03_R4
+
+66
+00:01:05,000 --> 00:01:05,999
+Speed: 57 km/h Eiri: 1.8 Distance: 2997.7 meters
+Lon: 68.213804 Lat: 26.398419
+RoadId: S_SB_C0019_INS_03_R4
+
+67
+00:01:06,000 --> 00:01:06,999
+Speed: 58 km/h Eiri: 1.7 Distance: 3013.8 meters
+Lon: 68.213663 Lat: 26.398354
+RoadId: S_SB_C0019_INS_03_R4
+
+68
+00:01:07,000 --> 00:01:07,999
+Speed: 59 km/h Eiri: 1.6 Distance: 3030.2 meters
+Lon: 68.213514 Lat: 26.398289
+RoadId: S_SB_C0019_INS_03_R4
+
+69
+00:01:08,000 --> 00:01:08,999
+Speed: 60 km/h Eiri: 1.8 Distance: 3047 meters
+Lon: 68.213367 Lat: 26.398219
+RoadId: S_SB_C0019_INS_03_R4
+
+70
+00:01:09,000 --> 00:01:09,999
+Speed: 61 km/h Eiri: 1.6 Distance: 3064 meters
+Lon: 68.21322 Lat: 26.398152
+RoadId: S_SB_C0019_INS_03_R4
+
+71
+00:01:10,000 --> 00:01:10,999
+Speed: 61 km/h Eiri: 1.8 Distance: 3081.1 meters
+Lon: 68.213064 Lat: 26.398082
+RoadId: S_SB_C0019_INS_03_R4
+
+72
+00:01:11,000 --> 00:01:11,999
+Speed: 62 km/h Eiri: 1.9 Distance: 3098.2 meters
+Lon: 68.212909 Lat: 26.398012
+RoadId: S_SB_C0019_INS_03_R4
+
+73
+00:01:12,000 --> 00:01:12,999
+Speed: 61 km/h Eiri: 1.7 Distance: 3115.1 meters
+Lon: 68.212756 Lat: 26.397946
+RoadId: S_SB_C0019_INS_03_R4
+
+74
+00:01:13,000 --> 00:01:13,999
+Speed: 61 km/h Eiri: 2.2 Distance: 3132.2 meters
+Lon: 68.212609 Lat: 26.397881
+RoadId: S_SB_C0019_INS_03_R4
+
+75
+00:01:14,000 --> 00:01:14,999
+Speed: 63 km/h Eiri: 1.7 Distance: 3149.7 meters
+Lon: 68.212454 Lat: 26.397811
+RoadId: S_SB_C0019_INS_03_R4
+
+76
+00:01:15,000 --> 00:01:15,999
+Speed: 63 km/h Eiri: 1.7 Distance: 3167.2 meters
+Lon: 68.212293 Lat: 26.397738
+RoadId: S_SB_C0019_INS_03_R4
+
+77
+00:01:16,000 --> 00:01:16,999
+Speed: 64 km/h Eiri: 1.8 Distance: 3185 meters
+Lon: 68.212134 Lat: 26.397667
+RoadId: S_SB_C0019_INS_03_R4
+
+78
+00:01:17,000 --> 00:01:17,999
+Speed: 65 km/h Eiri: 1.6 Distance: 3203 meters
+Lon: 68.211975 Lat: 26.397594
+RoadId: S_SB_C0019_INS_03_R4
+
+79
+00:01:18,000 --> 00:01:18,999
+Speed: 66 km/h Eiri: 1.7 Distance: 3221.2 meters
+Lon: 68.211811 Lat: 26.39752
+RoadId: S_SB_C0019_INS_03_R4
+
+80
+00:01:19,000 --> 00:01:19,999
+Speed: 66 km/h Eiri: 2.1 Distance: 3239.6 meters
+Lon: 68.211643 Lat: 26.39744
+RoadId: S_SB_C0019_INS_03_R4
+
+81
+00:01:20,000 --> 00:01:20,999
+Speed: 66 km/h Eiri: 1.9 Distance: 3258 meters
+Lon: 68.21148 Lat: 26.397367
+RoadId: S_SB_C0019_INS_03_R4
+
+82
+00:01:21,000 --> 00:01:21,999
+Speed: 66 km/h Eiri: 2.1 Distance: 3276.5 meters
+Lon: 68.211315 Lat: 26.397292
+RoadId: S_SB_C0019_INS_03_R4
+
+83
+00:01:22,000 --> 00:01:22,999
+Speed: 67 km/h Eiri: 2 Distance: 3295.2 meters
+Lon: 68.211149 Lat: 26.397218
+RoadId: S_SB_C0019_INS_03_R4
+
+84
+00:01:23,000 --> 00:01:23,999
+Speed: 66 km/h Eiri: 1.6 Distance: 3313.6 meters
+Lon: 68.210984 Lat: 26.397146
+RoadId: S_SB_C0019_INS_03_R4
+
+85
+00:01:24,000 --> 00:01:24,999
+Speed: 66 km/h Eiri: 1.5 Distance: 3331.9 meters
+Lon: 68.210819 Lat: 26.397073
+RoadId: S_SB_C0019_INS_03_R4
+
+86
+00:01:25,000 --> 00:01:25,999
+Speed: 67 km/h Eiri: 2 Distance: 3350.4 meters
+Lon: 68.210653 Lat: 26.397001
+RoadId: S_SB_C0019_INS_03_R4
+
+87
+00:01:26,000 --> 00:01:26,999
+Speed: 67 km/h Eiri: 1.8 Distance: 3368.9 meters
+Lon: 68.210484 Lat: 26.396928
+RoadId: S_SB_C0019_INS_03_R4
+
+88
+00:01:27,000 --> 00:01:27,999
+Speed: 67 km/h Eiri: 1.6 Distance: 3387.5 meters
+Lon: 68.210316 Lat: 26.396854
+RoadId: S_SB_C0019_INS_03_R4
+
+89
+00:01:28,000 --> 00:01:28,999
+Speed: 68 km/h Eiri: 1.7 Distance: 3406.3 meters
+Lon: 68.210147 Lat: 26.396778
+RoadId: S_SB_C0019_INS_03_R4
+
+90
+00:01:29,000 --> 00:01:29,999
+Speed: 68 km/h Eiri: 1.9 Distance: 3425.3 meters
+Lon: 68.209977 Lat: 26.396701
+RoadId: S_SB_C0019_INS_03_R4
+
+91
+00:01:30,000 --> 00:01:30,999
+Speed: 69 km/h Eiri: 2 Distance: 3444.4 meters
+Lon: 68.209805 Lat: 26.396624
+RoadId: S_SB_C0019_INS_03_R4
+
+92
+00:01:31,000 --> 00:01:31,999
+Speed: 69 km/h Eiri: 2.5 Distance: 3463.7 meters
+Lon: 68.209634 Lat: 26.396544
+RoadId: S_SB_C0019_INS_03_R4
+
+93
+00:01:32,000 --> 00:01:32,999
+Speed: 70 km/h Eiri: 1.8 Distance: 3483.1 meters
+Lon: 68.209461 Lat: 26.396462
+RoadId: S_SB_C0019_INS_03_R4
+
+94
+00:01:33,000 --> 00:01:33,999
+Speed: 70 km/h Eiri: 1.9 Distance: 3502.4 meters
+Lon: 68.209288 Lat: 26.396385
+RoadId: S_SB_C0019_INS_03_R4
+
+95
+00:01:34,000 --> 00:01:34,999
+Speed: 70 km/h Eiri: 1.8 Distance: 3521.8 meters
+Lon: 68.209115 Lat: 26.396307
+RoadId: S_SB_C0019_INS_03_R4
+
+96
+00:01:35,000 --> 00:01:35,999
+Speed: 69 km/h Eiri: 1.5 Distance: 3541.1 meters
+Lon: 68.208941 Lat: 26.396228
+RoadId: S_SB_C0019_INS_03_R4
+
+97
+00:01:36,000 --> 00:01:36,999
+Speed: 69 km/h Eiri: 1.8 Distance: 3560.3 meters
+Lon: 68.208767 Lat: 26.396144
+RoadId: S_SB_C0019_INS_03_R4
+
+98
+00:01:37,000 --> 00:01:37,999
+Speed: 69 km/h Eiri: 1.7 Distance: 3579.4 meters
+Lon: 68.208601 Lat: 26.396067
+RoadId: S_SB_C0019_INS_03_R4
+
+99
+00:01:38,000 --> 00:01:38,999
+Speed: 68 km/h Eiri: 2.7 Distance: 3598.3 meters
+Lon: 68.20843 Lat: 26.395993
+RoadId: S_SB_C0019_INS_03_R4
+
+100
+00:01:39,000 --> 00:01:39,999
+Speed: 67 km/h Eiri: 1.9 Distance: 3616.8 meters
+Lon: 68.208264 Lat: 26.395919
+RoadId: S_SB_C0019_INS_03_R4
+
+101
+00:01:40,000 --> 00:01:40,999
+Speed: 67 km/h Eiri: 2.5 Distance: 3635.5 meters
+Lon: 68.208096 Lat: 26.395851
+RoadId: S_SB_C0019_INS_03_R4
+
+102
+00:01:41,000 --> 00:01:41,999
+Speed: 68 km/h Eiri: 1.9 Distance: 3654.3 meters
+Lon: 68.207927 Lat: 26.395774
+RoadId: S_SB_C0019_INS_03_R4
+
+103
+00:01:42,000 --> 00:01:42,999
+Speed: 68 km/h Eiri: 1.8 Distance: 3673.2 meters
+Lon: 68.207752 Lat: 26.395704
+RoadId: S_SB_C0019_INS_03_R4
+
+104
+00:01:43,000 --> 00:01:43,999
+Speed: 68 km/h Eiri: 2 Distance: 3692.2 meters
+Lon: 68.207581 Lat: 26.395633
+RoadId: S_SB_C0019_INS_03_R4
+
+105
+00:01:44,000 --> 00:01:44,999
+Speed: 68 km/h Eiri: 1.9 Distance: 3711.2 meters
+Lon: 68.207408 Lat: 26.395555
+RoadId: S_SB_C0019_INS_03_R4
+
+106
+00:01:45,000 --> 00:01:45,999
+Speed: 69 km/h Eiri: 1.6 Distance: 3730.2 meters
+Lon: 68.207237 Lat: 26.395481
+RoadId: S_SB_C0019_INS_03_R4
+
+107
+00:01:46,000 --> 00:01:46,999
+Speed: 69 km/h Eiri: 1.6 Distance: 3749.4 meters
+Lon: 68.207065 Lat: 26.395404
+RoadId: S_SB_C0019_INS_03_R4
+
+108
+00:01:47,000 --> 00:01:47,999
+Speed: 70 km/h Eiri: 2.1 Distance: 3768.8 meters
+Lon: 68.206889 Lat: 26.395323
+RoadId: S_SB_C0019_INS_03_R4
+
+109
+00:01:48,000 --> 00:01:48,999
+Speed: 70 km/h Eiri: 1.6 Distance: 3788.3 meters
+Lon: 68.206713 Lat: 26.395243
+RoadId: S_SB_C0019_INS_03_R4
+
+110
+00:01:49,000 --> 00:01:49,999
+Speed: 71 km/h Eiri: 3.6 Distance: 3807.9 meters
+Lon: 68.206535 Lat: 26.395164
+RoadId: S_SB_C0019_INS_03_R4
+
+111
+00:01:50,000 --> 00:01:50,999
+Speed: 71 km/h Eiri: 2 Distance: 3827.7 meters
+Lon: 68.206358 Lat: 26.395089
+RoadId: S_SB_C0019_INS_03_R4
+
+112
+00:01:51,000 --> 00:01:51,999
+Speed: 72 km/h Eiri: 2 Distance: 3847.7 meters
+Lon: 68.206179 Lat: 26.39501
+RoadId: S_SB_C0019_INS_03_R4
+
+113
+00:01:52,000 --> 00:01:52,999
+Speed: 73 km/h Eiri: 2 Distance: 3867.9 meters
+Lon: 68.205999 Lat: 26.394928
+RoadId: S_SB_C0019_INS_03_R4
+
+114
+00:01:53,000 --> 00:01:53,999
+Speed: 72 km/h Eiri: 1.8 Distance: 3888 meters
+Lon: 68.205821 Lat: 26.394844
+RoadId: S_SB_C0019_INS_03_R4
+
+115
+00:01:54,000 --> 00:01:54,999
+Speed: 71 km/h Eiri: 2 Distance: 3907.8 meters
+Lon: 68.205642 Lat: 26.394762
+RoadId: S_SB_C0019_INS_03_R4
+
+116
+00:01:55,000 --> 00:01:55,999
+Speed: 70 km/h Eiri: 1.6 Distance: 3927.3 meters
+Lon: 68.205472 Lat: 26.394679
+RoadId: S_SB_C0019_INS_03_R4
+
+117
+00:01:56,000 --> 00:01:56,999
+Speed: 69 km/h Eiri: 2.2 Distance: 3946.4 meters
+Lon: 68.205304 Lat: 26.394602
+RoadId: S_SB_C0019_INS_03_R4
+
+118
+00:01:57,000 --> 00:01:57,999
+Speed: 69 km/h Eiri: 1.8 Distance: 3965.4 meters
+Lon: 68.205133 Lat: 26.394529
+RoadId: S_SB_C0019_INS_03_R4
+
+119
+00:01:58,000 --> 00:01:58,999
+Speed: 68 km/h Eiri: 1.7 Distance: 3984.4 meters
+Lon: 68.204958 Lat: 26.394459
+RoadId: S_SB_C0019_INS_03_R4
+
+120
+00:01:59,000 --> 00:01:59,999
+Speed: 68 km/h Eiri: 1.8 Distance: 4003.5 meters
+Lon: 68.204785 Lat: 26.394385
+RoadId: S_SB_C0019_INS_03_R4
+
+121
+00:02:00,000 --> 00:02:00,999
+Speed: 69 km/h Eiri: 1.9 Distance: 4022.6 meters
+Lon: 68.204614 Lat: 26.394308
+RoadId: S_SB_C0019_INS_03_R4
+
+122
+00:02:01,000 --> 00:02:01,999
+Speed: 69 km/h Eiri: 2.5 Distance: 4041.9 meters
+Lon: 68.204442 Lat: 26.394231
+RoadId: S_SB_C0019_INS_03_R4
+
+123
+00:02:02,000 --> 00:02:02,999
+Speed: 70 km/h Eiri: 2.1 Distance: 4061.3 meters
+Lon: 68.204267 Lat: 26.394153
+RoadId: S_SB_C0019_INS_03_R4
+
+124
+00:02:03,000 --> 00:02:03,999
+Speed: 71 km/h Eiri: 1.7 Distance: 4081.1 meters
+Lon: 68.204092 Lat: 26.394074
+RoadId: S_SB_C0019_INS_03_R4
+
+125
+00:02:04,000 --> 00:02:04,999
+Speed: 71 km/h Eiri: 1.9 Distance: 4101 meters
+Lon: 68.203915 Lat: 26.393991
+RoadId: S_SB_C0019_INS_03_R4
