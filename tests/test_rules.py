@@ -70,3 +70,29 @@ def test_merge_and_intervals_add_up():
 def test_sample_units_merge_short_tail():
     u = sample_units(0, 7216.9, 500)
     assert u[-1][1] == 7216.9 and len(u) == 14
+
+
+def test_drive_confirm_page_is_followed():
+    from roadscan.pipeline import _drive_response
+
+    class R:
+        def __init__(self, ctype, text=""):
+            self.headers, self.text = {"content-type": ctype}, text
+
+        def close(self):
+            pass
+
+    page = ('<form id="download-form" action="https://drive.usercontent.google.com/download" method="get">'
+            '<input type="hidden" name="id" value="ABC"><input type="hidden" name="export" value="download">'
+            '<input type="hidden" name="confirm" value="t"><input type="hidden" name="uuid" value="U1"></form>')
+    calls = []
+
+    class S:
+        cookies = {}
+
+        def get(self, url, params=None, **kw):
+            calls.append((url, params))
+            return R("text/html", page) if len(calls) == 1 else R("video/mp4")
+
+    assert _drive_response(S(), "ABC").headers["content-type"] == "video/mp4"
+    assert calls[1][1]["uuid"] == "U1" and calls[1][1]["id"] == "ABC"

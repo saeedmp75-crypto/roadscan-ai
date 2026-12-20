@@ -47,19 +47,48 @@ def download_video(url: str, dest_dir: str | None = None) -> str:
         with yt_dlp.YoutubeDL(opts) as ydl:
             info = ydl.extract_info(url, download=True)
             return ydl.prepare_filename(info)
-    m = re.search(r"drive\.google\.com/(?:file/d/|open\?id=|uc\?id=)([\w-]+)", url)
-    if m:
-        url = f"https://drive.google.com/uc?export=download&id={m.group(1)}&confirm=t"
+    m = re.search(r"drive\.google\.com/(?:file/d/|open\?id=|uc\?id=|uc\?export=download&id=)([\w-]+)", url) \
+        or re.search(r"[?&]id=([\w-]+)", url) if "google.com" in url else None
     import requests
     path = os.path.join(dest_dir, "video.mp4")
-    with requests.get(url, stream=True, timeout=60) as r:
+    sess = requests.Session()
+    if m:
+        r = _drive_response(sess, m.group(1))
+    else:
+        r = sess.get(url, stream=True, timeout=60)
+    with r:
         r.raise_for_status()
-        ctype = r.headers.get("content-type", "")
-        if "text/html" in ctype:
-            raise ValueError("The link opened a web page, not a video file. Use a direct or public share link.")
+        if "text/html" in r.headers.get("content-type", ""):
+            raise ValueError("The link opened a web page, not a video file. For Google Drive, set sharing to "
+                             "'Anyone with the link'; otherwise use a direct link to the .mp4 file.")
         with open(path, "wb") as f:
             for chunk in r.iter_content(1 << 20):
                 f.write(chunk)
+    if os.path.getsize(path) < 10_000:
+        raise ValueError("The downloaded file is too small to be a video. Check that the link is public.")
+    return path
+
+
+def _drive_response(sess, file_id: str):
+    """Open a Google Drive file for streaming. Large files first show a 'can't scan for viruses' page
+    with a form; its hidden fields (confirm, uuid) are sent back to get the file itself."""
+    url = "https://drive.usercontent.google.com/download"
+    params = {"id": file_id, "export": "download", "confirm": "t"}
+    r = sess.get(url, params=params, stream=True, timeout=60)
+    if "text/html" not in r.headers.get("content-type", ""):
+        return r
+    html = r.text
+    r.close()
+    form = re.search(r'<form[^>]+action="([^"]+)"(.*?)</form>', html, re.S)
+    if form:
+        action = form.group(1).replace("&amp;", "&")
+        fields = dict(re.findall(r'<input[^>]+name="([^"]+)"[^>]+value="([^"]*)"', form.group(2)))
+        return sess.get(action, params=fields, stream=True, timeout=60)
+    # older Drive pages: confirm token in a link or cookie
+    tok = re.search(r"confirm=([\w-]+)", html)
+    tok = tok.group(1) if tok else next((v for k, v in sess.cookies.items() if k.startswith("download_warning")), "t")
+    return sess.get("https://drive.google.com/uc", params={"export": "download", "id": file_id, "confirm": tok},
+                    stream=True, timeout=60)
     return path
 
 
