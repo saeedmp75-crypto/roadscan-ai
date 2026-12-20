@@ -91,7 +91,7 @@ def plan_frames(log: pd.DataFrame, fps: float, n_frames: int, interval_m: float)
 
 def process_video(path: str, log: pd.DataFrame | None, cal: Calibration, survey: SurveyInfo,
                   detector=None, progress: Callable[[float, str], None] | None = None,
-                  max_width: int = 960, keep_frames: int = 600) -> dict:
+                  max_width: int = 960, keep_frames: int = 300) -> dict:
     """Run the full pipeline. Returns dict with detections, frames (jpg bytes) and plan."""
     meta = video_meta(path)
     if log is None:

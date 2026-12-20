@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import io
 import os
+import shutil
 import tempfile
 import zipfile
 
@@ -109,6 +110,28 @@ tabs = st.tabs(["① Inputs", "② Process", "③ Review", "④ Summary", "⑤ R
 
 
 # ====================================================================== 1 inputs
+def _drop_old_video():
+    """Delete the previous uploaded/downloaded video so the free server's disk and memory stay small."""
+    old = ss.get("video_path")
+    if old and old != DEMO_VIDEO and os.path.exists(old):
+        try:
+            os.remove(old)
+        except OSError:
+            pass
+    ss.result, ss.events = None, None
+
+
+def _use_video_file(up):
+    """Copy the upload to disk in chunks, then release the uploader so its bytes leave memory."""
+    _drop_old_video()
+    tmp = tempfile.NamedTemporaryFile(delete=False, suffix=os.path.splitext(up.name)[1])
+    up.seek(0)
+    shutil.copyfileobj(up, tmp, 4 << 20)
+    tmp.close()
+    ss.video_path, ss.video_label = tmp.name, up.name
+    ss.up_key = ss.get("up_key", 0) + 1   # new widget key drops the uploaded bytes
+
+
 with tabs[0]:
     left, right = st.columns([1.1, 1])
     with left:
@@ -116,18 +139,19 @@ with tabs[0]:
         src = st.radio("Video source", ["Upload video file", "Paste video link", "Use pilot road demo clip"],
                        horizontal=True)
         if src == "Upload video file":
-            up = st.file_uploader("Upload video (mp4, mov, avi, mkv)", type=["mp4", "mov", "avi", "mkv"])
+            up = st.file_uploader("Upload video (mp4, mov, avi, mkv), up to 200 MB", type=["mp4", "mov", "avi", "mkv"],
+                                  key=f"video_up_{ss.get('up_key', 0)}")
+            st.caption("Longer surveys: paste a Google Drive or direct link instead (no size limit), or split the "
+                       "video into parts of about 3 km.")
             if up is not None and st.button("Use this video", type="primary"):
-                tmp = tempfile.NamedTemporaryFile(delete=False, suffix=os.path.splitext(up.name)[1])
-                tmp.write(up.getbuffer())
-                tmp.close()
-                ss.video_path, ss.video_label = tmp.name, up.name
+                _use_video_file(up)
                 st.rerun()
         elif src == "Paste video link":
             url = st.text_input("Video link (direct mp4, Google Drive public link or YouTube)")
             if st.button("Load video from link", type="primary", disabled=not url):
                 with st.spinner("Downloading video..."):
                     try:
+                        _drop_old_video()
                         ss.video_path = download_video(url)
                         ss.video_label = url[:60]
                         st.rerun()
@@ -136,6 +160,7 @@ with tabs[0]:
         else:
             st.info("Pilot road S_SB_C0019_INS_03_R4, chainage 2,510 m to 4,101 m (2 min clip, with its Roadroid log).")
             if st.button("Load demo clip", type="primary"):
+                _drop_old_video()
                 ss.video_path, ss.video_label = DEMO_VIDEO, "Pilot demo clip (2.5-4.1 km)"
                 ss.srt_text = open(DEMO_SRT, encoding="utf-8").read()
                 st.rerun()
@@ -281,8 +306,9 @@ with tabs[1]:
                 st.write(f"3. Sampling one frame every {cal.depth_m} m; road zone {cal.near_offset_m}-"
                          f"{cal.near_offset_m + cal.depth_m} m ahead; {cal.m_per_px * 1000:.1f} mm/px")
                 bar = st.progress(0.0, "Detecting...")
+                ss.result, ss.events = None, None   # free the previous run first
                 res = process_video(ss.video_path, log, cal, survey, detector,
-                                    progress=lambda f, m: bar.progress(min(f, 1.0), m))
+                                    progress=lambda f, m: bar.progress(min(f, 1.0), m), keep_frames=300)
                 det = res["detections"]
                 st.write(f"4-6. Detected, measured and rated {len(det)} distress detections in {len(res['plan'])} frames")
                 ev = merge_events(det, gap_m=gap, min_conf=min_conf)
